@@ -23,14 +23,15 @@ Currently, My research aim is to explore compositional and spatial reasoning of 
 
 
 # 🔥 News
-- *2026.05*: &nbsp;🎉🎉 SceneCritic short version will be presented at the <a href="https://opensun3d.github.io/" target="_blank">Workshop on Open-World 3D Scene Understanding with Foundation Models</a>, the <a href="https://mars-eai.github.io/CVPR-SCI-MARS-Webpage/" target="_blank">1st Workshop on Multi-Agent Robotic Systems</a>, and the <a href="https://knowledgemr-workshop.github.io/" target="_blank">2nd Workshop on Knowledge-Intensive Multimodal Reasoning</a> @ **CVPR 2026**!!
-- *2025.08 - 2026.05*: &nbsp;🎉🎉 Reviewer for **CVPR 2026, CVPRW MAR 2026, ECCV 2026, NeurIPS 2026**! 
-- *2025.08*: &nbsp;🎉🎉 Started PhD in Computer Science at  **Stony Brook University**!
-- *2024.09*: &nbsp;🎉🎉 One paper was accepted to **NeurIPS'24**!
-- *2024.07*: &nbsp;🎉🎉 Started working as a Computer Vision Scientist at **Wicket LLC**!
-- *2024.04*: &nbsp;🎉🎉 Defended masters thesis on **Learning Spatial Representation for Efficient Robot Navigation**!
-- *2024.03*: &nbsp;🎉🎉 One paper was accepted to **ECCV'24**!
-- *2022.09*: &nbsp;🎉🎉 Started Masters in AI at **Boston University**!
+- *2026.10*: &nbsp;🎉 Recognised as **Top Reviewer at NeurIPS 2026**! 
+- *2026.05*: &nbsp;🎉 SceneCritic short version was presented at the <a href="https://opensun3d.github.io/" target="_blank">Workshop on Open-World 3D Scene Understanding with Foundation Models</a>, the <a href="https://mars-eai.github.io/CVPR-SCI-MARS-Webpage/" target="_blank">1st Workshop on Multi-Agent Robotic Systems</a>, and the <a href="https://knowledgemr-workshop.github.io/" target="_blank">2nd Workshop on Knowledge-Intensive Multimodal Reasoning</a> @ **CVPR 2026**!!
+- *2025.08 - 2026.05*: &nbsp;🎉 Reviewer for **CVPR 2026, CVPRW MAR 2026, ECCV 2026, NeurIPS 2026**! 
+- *2025.08*: &nbsp;🎉 Started PhD in Computer Science at  **Stony Brook University**!
+- *2024.09*: &nbsp;🎉 Text to Blind Motion paper was accepted to **NeurIPS'24**!
+- *2024.07*: &nbsp;🎉 Started working as a Computer Vision Scientist at **Wicket LLC**!
+- *2024.04*: &nbsp;🎉 Defended masters thesis on **Learning Spatial Representation for Efficient Robot Navigation**!
+- *2024.03*: &nbsp;🎉 UniLCD paper was accepted to **ECCV'24**!
+- *2022.09*: &nbsp;🎉 Started Masters in AI at **Boston University**!
 
 # 📝 Publications 
 
@@ -82,8 +83,8 @@ Hee Jae Kim, **Kathakoli Sengupta**, Masaki Kuribayashi, Hernisa Kacorri, Eshed 
 </div>
 </div> -->
 # 💻 Experience
-- *2026.05 - Now*, **Research Assistant**, Stony Brook University (Advisor: Prof. Paola Cascante-Bonilla).
-- *2025.08 - 2026.05*, **Teaching Assistant**, Stony Brook University (CSE590 Vision and Language Models).
+- *2025.08 - Now*, **Doctoral Researcher**, Stony Brook University (Advisor: Prof. Paola Cascante-Bonilla).
+- *2025.08 - 2025.12*, **Teaching Assistant**, Stony Brook University (CSE590 Vision and Language Models).
 - *2024.07 - 2025.05*, **Computer Vision Scientist**, Wicket LLC.
 - *2023.03 - 2024.05*, **Research Assistant**, Boston University College of Engineering, H2X Lab (Advisor: Prof. Eshed Ohn-Bar).
 - *2023.09 - 2023.12*, **Teaching Assistant**, Boston University (EC-518 Robot Learning).
